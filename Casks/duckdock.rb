@@ -1,8 +1,8 @@
 cask "duckdock" do
-  version "0.15.0"
-  sha256 "79244b15fd86e40e0b70c5f5320a91b4ce3f362d0a686fe9d88a93a432d9d7a7"
+  version "0.16.0"
+  sha256 "72d230f226968676e25b07a2820eb9a3240500877b4660e9024fc4bb2b319d22"
 
-  url "https://github.com/askrubberduck/homebrew-tap/releases/download/duckdock-0.15.0/duckdock-macos-arm64.app.zip"
+  url "https://github.com/askrubberduck/homebrew-tap/releases/download/duckdock-0.16.0/duckdock-macos-arm64.app.zip"
   name "duckdock"
   desc "Run Claude Code, Codex and opencode sessions on your SSH hosts from one TUI"
   homepage "https://github.com/askrubberduck/homebrew-tap"

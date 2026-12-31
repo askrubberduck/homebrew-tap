@@ -1,7 +1,7 @@
 class Duckdock < Formula
   desc "Run Claude Code, Codex and opencode sessions on your SSH hosts from one TUI"
   homepage "https://github.com/askrubberduck/homebrew-tap"
-  version "0.18.1"
+  version "0.18.2"
   license "MIT" # duckdock's own; the parts it carries: THIRD_PARTY_NOTICES.md
 
   # macOS gets the cask, whose app carries this binary. The urls stay outside on_linux: a formula
@@ -9,32 +9,32 @@ class Duckdock < Formula
   depends_on :linux
 
   on_intel do
-    url "https://github.com/askrubberduck/homebrew-tap/releases/download/duckdock-0.18.1/duckdock-linux-x64.gz"
-    sha256 "8b07471be8a1567369c789031bcc25817e2784f580ded094642410db8df25135"
+    url "https://github.com/askrubberduck/homebrew-tap/releases/download/duckdock-0.18.2/duckdock-linux-x64.gz"
+    sha256 "82ba2896ee30b73007a449075005297ee76f1d36d7496d5af9c1429c166b78a1"
   end
   on_arm do
-    url "https://github.com/askrubberduck/homebrew-tap/releases/download/duckdock-0.18.1/duckdock-linux-arm64.gz"
-    sha256 "42b1b4bdfc0dcb649d458a45bba7eb50daff132760f3a46c042f1af4923e7b8e"
+    url "https://github.com/askrubberduck/homebrew-tap/releases/download/duckdock-0.18.2/duckdock-linux-arm64.gz"
+    sha256 "bace695cafdf3b11e742741e6ac9f063298f75bb1833390206ddd463667288b1"
   end
 
   # Builds `duckdock host add` copies to remote hosts; it looks in ../lib/duckdock.
   resource "darwin-arm64" do
-    url "https://github.com/askrubberduck/homebrew-tap/releases/download/duckdock-0.18.1/duckdock-darwin-arm64"
-    sha256 "fa68ba1e3f6ae45f0ff5c99354ca257a667973b864454aca5c9215a014c75a68"
+    url "https://github.com/askrubberduck/homebrew-tap/releases/download/duckdock-0.18.2/duckdock-darwin-arm64"
+    sha256 "2650c6a7761ce75cb6cadb21b7468c97233d4c4de63a73cbd73cca28a7f5e7ec"
   end
 
   resource "linux-x64" do
-    url "https://github.com/askrubberduck/homebrew-tap/releases/download/duckdock-0.18.1/duckdock-linux-x64.gz"
-    sha256 "8b07471be8a1567369c789031bcc25817e2784f580ded094642410db8df25135"
+    url "https://github.com/askrubberduck/homebrew-tap/releases/download/duckdock-0.18.2/duckdock-linux-x64.gz"
+    sha256 "82ba2896ee30b73007a449075005297ee76f1d36d7496d5af9c1429c166b78a1"
   end
 
   resource "linux-arm64" do
-    url "https://github.com/askrubberduck/homebrew-tap/releases/download/duckdock-0.18.1/duckdock-linux-arm64.gz"
-    sha256 "42b1b4bdfc0dcb649d458a45bba7eb50daff132760f3a46c042f1af4923e7b8e"
+    url "https://github.com/askrubberduck/homebrew-tap/releases/download/duckdock-0.18.2/duckdock-linux-arm64.gz"
+    sha256 "bace695cafdf3b11e742741e6ac9f063298f75bb1833390206ddd463667288b1"
   end
 
   resource "notices" do
-    url "https://github.com/askrubberduck/homebrew-tap/releases/download/duckdock-0.18.1/THIRD_PARTY_NOTICES.md"
+    url "https://github.com/askrubberduck/homebrew-tap/releases/download/duckdock-0.18.2/THIRD_PARTY_NOTICES.md"
     sha256 "c13b408086d32a77025ed8ba1c5279d2aaf9895b63a2edb20e8f277f521f0180"
   end
 
